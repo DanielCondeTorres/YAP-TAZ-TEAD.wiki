@@ -120,7 +120,7 @@ During this work, simulations of the protein complex with different ligands have
 
 | Compound                          | Observations                                   | References                                                                                                                                               |
 |----------------------------------|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Molecules from Inventiva Patent  | TEAD interface 3                               | (https://doi.org/10.1080/13543776.2018.1549226) (https://www.mdpi.com/1420-3049/25/24/6001) |
+| [Molecules from Inventiva Patent](https://patents.google.com/patent/WO2017064277A1/nl)  | TEAD interface 3                               | (https://doi.org/10.1080/13543776.2018.1549226) (https://www.mdpi.com/1420-3049/25/24/6001) |
 | Molecules from Mass General Patent | TEAD central Pocket  | (https://doi.org/10.1080/13543776.2018.1549226) |
 | [Verteporfin](https://www.fishersci.at/shop/products/verteporfin-medchemexpress-4/16418368)  | Binds to YAP| (http://www.genesdev.org/cgi/doi/10.1101/gad.192856.112) (https://www.mdpi.com/1420-3049/25/24/6001)                                       |
 | divinyl-dipyrrin  | Uknown mechanism |(http://www.genesdev.org/cgi/doi/10.1101/gad.192856.112)|                                  
