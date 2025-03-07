@@ -8,3 +8,5 @@ This ligand [binds](http://www.genesdev.org/cgi/doi/10.1101/gad.192856.112) to Y
 
 ## YAP-TEAD  
 <img src="https://github.com/user-attachments/assets/e118d669-248e-453d-aecd-62b44623cf7a" width="300" />
+<img src="https://github.com/user-attachments/assets/5b452948-15ba-4716-8f0b-955c29065e27" width="300" />
+
