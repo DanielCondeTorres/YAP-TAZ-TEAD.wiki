@@ -3,7 +3,7 @@ Nota: convert Screenshot\ from\ 2025-03-07\ 09-50-39.png -fuzz 20%% -transparent
 ![image](https://github.com/user-attachments/assets/6330ed45-3332-46c0-9822-8a47744dbeca)
 
 This ligand [binds](http://www.genesdev.org/cgi/doi/10.1101/gad.192856.112) to YAP/TAZ
-
+OJO COLORES QUE CAMBIA
 # Mus Musculus
 
 ## YAP-TEAD  
@@ -17,8 +17,12 @@ This ligand [binds](http://www.genesdev.org/cgi/doi/10.1101/gad.192856.112) to Y
 # Human 3KYS
 
 ## AlphaFold
+<img src="https://github.com/user-attachments/assets/8384a02c-a7b6-4776-a265-e4aa112c2818" width="600" />
+
 
 ## PDB
+<img src="https://github.com/user-attachments/assets/0b3b6df5-580f-476e-8c19-e73f479d1c79" width="600" />
+
 
 # Human Paper 
 
