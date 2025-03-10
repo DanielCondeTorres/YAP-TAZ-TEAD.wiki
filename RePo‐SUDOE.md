@@ -82,6 +82,15 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 |:--:|
 | *Contacts between com YAP-TEAD* |
 
+
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/a5b09f96-b54e-47cb-bc1f-768ab196aecc) |
+|:--:|
+| *DSSP TEAD* |
+
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/a5b09f96-b54e-47cb-bc1f-768ab196aecc) |
+|:--:|
+| *DSSP YAP* |
+
 # Ligands Simulations:
 
 ## Yap-targeting molecules
