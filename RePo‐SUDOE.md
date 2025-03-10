@@ -55,7 +55,29 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 
 ![tev](https://github.com/user-attachments/assets/21ce56bd-73fc-4a10-b3c7-abf95d59f985)
 
+- **YAP** in **:red_circle: red**
+- **TEAD** in **:large_blue_circle: blue**.
+
 ## His-YAP/TEAD4
 
 ![no-tev](https://github.com/user-attachments/assets/4e6e4e5d-4f7d-4d15-a6d1-dbe8085f4449)
 
+- **YAP** in **:red_circle: red**
+- **TEAD** in **:large_blue_circle: blue**.
+
+
+# Ligands Simulations:
+
+## Yap-targeting molecules
+
+### Verteporfin
+
+## TEAD-targeting 1, 2 or 3 binding sites
+
+### BS 3 :  15-AA peptide
+### BS 2: tricyclic compound 42
+
+
+## TEAD-targeting hydrophobic pocket : allosteric PPID
+
+### K-975
