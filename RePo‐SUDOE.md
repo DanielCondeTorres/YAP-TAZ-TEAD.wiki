@@ -83,11 +83,15 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 | *Contacts between com YAP-TEAD* |
 
 
-| ![Descripción de la imagen](https://github.com/user-attachments/assets/a5b09f96-b54e-47cb-bc1f-768ab196aecc) |
+
+
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/3b2227e5-0955-4ebd-b4fa-96af60b0890a) |
 |:--:|
 | *DSSP TEAD* |
 
-| ![Descripción de la imagen](https://github.com/user-attachments/assets/a5b09f96-b54e-47cb-bc1f-768ab196aecc) |
+
+
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/f41d46aa-eca6-4f45-ac37-9a18b3475094) |
 |:--:|
 | *DSSP YAP* |
 
@@ -110,7 +114,8 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 #### His-YAP/TEAD4
 
 
-![Screenshot from 2025-03-10 14-41-37](https://github.com/user-attachments/assets/098b9128-3dc0-45b7-ba1e-92d5178cab3c)
+
+![Screenshot from 2025-03-10 14-41-37](https://github.com/user-attachments/assets/f4e0997d-c7cf-4b23-8aa7-9af75a63d41f)
 
 
 ![Screenshot from 2025-03-10 14-46-30](https://github.com/user-attachments/assets/6d589e09-09ff-497b-be1c-22769d116a33)
