@@ -35,6 +35,7 @@ HHHHHHENLYFQGAGHQIVHVRGDSETDLEALFNAVMNPKTANVPQTVPMRLRKLPDSFFKPPE
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/a00c31c6-62a1-4c62-9c46-17947432e0ac) |
 |:--:|
 | *His-TEV-hYAP* |
+
 And 
 
 ### His-YAP (approx. 50-100)
@@ -65,6 +66,21 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 - **YAP** in **:red_circle: red**
 - **TEAD** in **:large_blue_circle: blue**.
 
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/2148516a-9070-4b23-be29-6f67c1fdd7e5) |
+|:--:|
+| *Contact Map* |
+
+
+
+
+
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/88612f23-036a-4245-a261-d8f68c90ebc4) |
+|:--:|
+| *Distance between com YAP-TEAD vs Time* |
+
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/a5b09f96-b54e-47cb-bc1f-768ab196aecc) |
+|:--:|
+| *Contacts between com YAP-TEAD* |
 
 # Ligands Simulations:
 
