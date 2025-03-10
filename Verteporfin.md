@@ -6,6 +6,12 @@ This ligand [binds](http://www.genesdev.org/cgi/doi/10.1101/gad.192856.112) to Y
 OJO COLORES QUE CAMBIA
 # Mus Musculus
 
+| ![YAP-TEAD](https://github.com/user-attachments/assets/94c3a27e-1c81-4fbc-8c2f-51ce3e704163) | ![TAZ-TEAD](https://github.com/user-attachments/assets/1feae799-0e1c-4537-8334-4856950628c7) |
+|:--:|:--:|
+| *YAP-TEAD Mus Musculus* | *TAZ-TEAD Mus Musculus* |
+
+
+
 ## YAP-TEAD  
 <img src="https://github.com/user-attachments/assets/e118d669-248e-453d-aecd-62b44623cf7a" width="300" />
 <img src="https://github.com/user-attachments/assets/5b452948-15ba-4716-8f0b-955c29065e27" width="600" />
