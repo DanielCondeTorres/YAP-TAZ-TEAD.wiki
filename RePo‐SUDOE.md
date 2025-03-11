@@ -51,6 +51,7 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 | *His-YAP* |
 
 # YAP-TEAD Free Simulation
+Here, we present the results of the free Molecular Dynamic simulations starting with the complex formed in a water-box.
 
 ## His-TEV-hYAP/hTEAD4
 
@@ -115,7 +116,18 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 |:--:|
 | *DSSP YAP* |
 
+
+
+
+
+
+
+
+
+
 # Ligands Simulations:
+
+Leveraging the advanced capabilities of VINA software, we conducted comprehensive docking studies with a variety of drugs targeting our YAP/TEAD complex. This was followed by an unrestrained molecular dynamics simulation, which revealed insightful details about the complex’s dynamic behavior and binding stability.
 
 ## Yap-targeting molecules
 
