@@ -89,9 +89,22 @@ From [TEAD](https://www.uniprot.org/uniprotkb/P28347/entry#structure)
 MEPSSWSGSESPAENMERMSDSADKPIDNDAEGVWSPDIEQSFQEALAIYPPCGRRKIILSDEGKMYGRNELIARYIKLRTGKTRTRKQVSSHIQVLARRKSRDFHSKLKDQTAKDKALQHMAAMSSAQIVSATAIHNKLGLPGIPRPTFPGAPGFWPGMIQTGQPGSSQDVKPFVQQAYPIQPAVTAPIPGFEPASAPAPSVPAWQGRSIGTTKLRLVEFSAFLEQQRDPDSYNKHLFVHIGHANHSYSDPLLESVDIRQIYDKFPEKKGGLKELFGKGPQNAFFLVKFWADLNCNIQDDAGAFYGVTSQYESSENMTVTCSTKVCSFGKQVVEKVETEYARFENGRFVYRINRSPMCEYMINFIHKLKHLPEKYMMNSVLENFTILLVVTNRDTQETLLCMACVFEVSNSEHGAQHHIYRLVKD
 ```
 The interfaces are:
-* Interface 1 β-sheet (194-214): RSIGTTKLRLVEFSAFLEQQ           
-* Interface 2 β-sheet (219-): SYNKHLFVHI
-* Interface 3 α-helix (-): 
+* Interface 1 β-sheet (217-230): LWMLEFSAFLERQQ           
+* Interface 2 β-sheet (233-243): DTYNKHLVFHI
+* Interface 3 β-helix (256-269): TVDI 
+* Interface 4 α-helix (-):  
+* Interface 5 α-helix (-):  
+* Interface 6 β-helix (-):  
+* Interface 7 β-helix (-):  
+* Interface 8 β-helix (-):  
+* Interface 9 β-helix (-):  
+* Interface 10 β-helix (-):  
+* Interface 11 β-helix (-):  
+* Interface 12 α-helix (-):  
+* Interface 13 α-helix (-):  
+* Interface 14 β-helix (-):  
+* Interface 15 β-helix (-):  
+* Interface 16 β-helix (-):  
 
 > [!IMPORTANT]
 > Here is the table with the amino acid codes in both one-letter and three-letter formats:
