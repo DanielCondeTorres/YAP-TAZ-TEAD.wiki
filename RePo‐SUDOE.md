@@ -59,6 +59,18 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 - **YAP** in **:red_circle: red**
 - **TEAD** in **:large_blue_circle: blue**.
 
+
+
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/bc0d5b15-c6b7-4fe2-9b3b-016b30a31864) |
+|:--:|
+| *Contact Map* | 
+
+
+
+| <img src="https://github.com/user-attachments/assets/58b8006d-bd57-4e51-84cc-472d5ec18194" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/42b65b09-5366-4a36-a47e-ccec0170c0cb" alt="Distances" width="600"> |
+|:--:|:--:|
+| *Distance between com YAP-TEAD vs Time* | *Contacts between com YAP-TEAD* |
+
 ## His-YAP/TEAD4
 
 ![no-tev](https://github.com/user-attachments/assets/4e6e4e5d-4f7d-4d15-a6d1-dbe8085f4449)
@@ -66,7 +78,7 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 - **YAP** in **:red_circle: red**
 - **TEAD** in **:large_blue_circle: blue**.
 
-| ![Descripción de la imagen](https://github.com/user-attachments/assets/2148516a-9070-4b23-be29-6f67c1fdd7e5) |
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/78a6f09b-35d2-4938-b6a1-72b5e353ffa55) |
 |:--:|
 | *Contact Map* |
 
@@ -74,13 +86,9 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 
 
 
-| ![Descripción de la imagen](https://github.com/user-attachments/assets/88612f23-036a-4245-a261-d8f68c90ebc4) |
-|:--:|
-| *Distance between com YAP-TEAD vs Time* |
-
-| ![Descripción de la imagen](https://github.com/user-attachments/assets/a5b09f96-b54e-47cb-bc1f-768ab196aecc) |
-|:--:|
-| *Contacts between com YAP-TEAD* |
+| <img src="https://github.com/user-attachments/assets/91231036-6614-4911-9f65-275e62c05da9" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/42250738-d55e-4fae-8681-f8eb4bc9ef69" alt="Distances" width="600"> |
+|:--:|:--:|
+| *Distance between com YAP-TEAD vs Time* | *Contacts between com YAP-TEAD* |
 
 
 
