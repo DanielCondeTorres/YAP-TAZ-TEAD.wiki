@@ -71,6 +71,19 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 |:--:|:--:|
 | *Distance between com YAP-TEAD vs Time* | *Contacts between com YAP-TEAD* |
 
+
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/6f17dbd0-d195-4f13-aceb-3b83097cf9a4) |
+|:--:|
+| *DSSP TEAD* |
+
+
+
+| ![Descripción de la imagen](https://github.com/user-attachments/assets/2a6feb06-5b80-4693-a8d6-107a2e1900c5) |
+|:--:|
+| *DSSP YAP* |
+
+
+
 ## His-YAP/TEAD4
 
 ![no-tev](https://github.com/user-attachments/assets/4e6e4e5d-4f7d-4d15-a6d1-dbe8085f4449)
@@ -96,7 +109,6 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/3b2227e5-0955-4ebd-b4fa-96af60b0890a) |
 |:--:|
 | *DSSP TEAD* |
-
 
 
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/f41d46aa-eca6-4f45-ac37-9a18b3475094) |
