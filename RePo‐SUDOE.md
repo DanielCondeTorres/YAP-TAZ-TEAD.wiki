@@ -166,10 +166,18 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 <img src="https://github.com/user-attachments/assets/612dbc46-bea6-4cfd-a4f3-6b01ecc24566" alt="Distances" width="300">
 
 
-
+#### His-TEV-hYAP/hTEAD4
 <img src="https://github.com/user-attachments/assets/27183c7d-42fb-420f-aac9-b5227d12806a" alt="Distances" width="400">
+
+
+
+#### His-YAP/TEAD4
+<img src="https://github.com/user-attachments/assets/66321e0d-f73c-4792-8373-1d8bbbcee903" alt="Distances" width="400">
 
 
 
 ### TED-347
 
+#### His-TEV-hYAP/hTEAD4
+
+#### His-YAP/TEAD4
