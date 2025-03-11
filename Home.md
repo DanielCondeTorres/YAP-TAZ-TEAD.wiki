@@ -91,7 +91,7 @@ MEPSSWSGSESPAENMERMSDSADKPIDNDAEGVWSPDIEQSFQEALAIYPPCGRRKIILSDEGKMYGRNELIARYIKLR
 The interfaces are:
 * Interface 1 β-sheet (318-324): VVEKVET           
 * Interface 2 α-sheet (345-369):  F314, Y346, F350, K353, L354, L357, V366, F370
-* Interface 3 X-helix ():  M86, L91, F95
+* Interface 3 X-helix ():  V242, I247, L272, V391, Y406
 
 
 > [!IMPORTANT]
