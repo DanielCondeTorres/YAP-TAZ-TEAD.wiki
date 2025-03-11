@@ -150,3 +150,12 @@ In the first step, we input the sequences into AlphaFold, obtaining .cif files, 
 ## TEAD-targeting hydrophobic pocket : allosteric PPID
 
 ### K-975
+
+<img src="https://github.com/user-attachments/assets/612dbc46-bea6-4cfd-a4f3-6b01ecc24566" alt="Distances" width="300">
+
+
+
+<img src="https://github.com/user-attachments/assets/27183c7d-42fb-420f-aac9-b5227d12806a" alt="Distances" width="400">
+
+
+
