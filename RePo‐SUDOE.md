@@ -1,4 +1,4 @@
-In this project we are going to use the following sequences:
+In this project we are going to use the following sequences: representation from(https://github.com/janash/iqb-2024/tree/main)
 
 ## For TEAD:
 
@@ -141,16 +141,20 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 |:--:|
 | [From: Wei, Changran & Li, Xiangqi. (2020). Determination of the migration effect and molecular docking of verteporfin in different subtypes of breast cancer cells. Molecular Medicine Reports. 22. 10.3892/mmr.2020.11482.](https://www.researchgate.net/publication/344090103_Determination_of_the_migration_effect_and_molecular_docking_of_verteporfin_in_different_subtypes_of_breast_cancer_cells) |
 
+<img src="https://github.com/user-attachments/assets/f4e0997d-c7cf-4b23-8aa7-9af75a63d41f" alt="Distances" width="300">
+![Screenshot from 2025-03-10 14-46-30](https://github.com/user-attachments/assets/6d589e09-09ff-497b-be1c-22769d116a33)
+
 #### His-TEV-hYAP/hTEAD4
 
 #### His-YAP/TEAD4
 
 ### Di-hidroergotamina
 
-![Screenshot from 2025-03-10 14-41-37](https://github.com/user-attachments/assets/f4e0997d-c7cf-4b23-8aa7-9af75a63d41f)
 
+#### His-TEV-hYAP/hTEAD4
+<img src="https://github.com/user-attachments/assets/1f062c2d-ab2d-4542-9758-9e6c995abd35" alt="Dihidro_2d_pic" width="300">
 
-![Screenshot from 2025-03-10 14-46-30](https://github.com/user-attachments/assets/6d589e09-09ff-497b-be1c-22769d116a33)
+#### His-YAP/TEAD4
 
 
 ## TEAD-targeting 1, 2 or 3 binding sites
