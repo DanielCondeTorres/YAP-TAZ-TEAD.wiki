@@ -141,20 +141,37 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 |:--:|
 | [From: Wei, Changran & Li, Xiangqi. (2020). Determination of the migration effect and molecular docking of verteporfin in different subtypes of breast cancer cells. Molecular Medicine Reports. 22. 10.3892/mmr.2020.11482.](https://www.researchgate.net/publication/344090103_Determination_of_the_migration_effect_and_molecular_docking_of_verteporfin_in_different_subtypes_of_breast_cancer_cells) |
 
+
 <img src="https://github.com/user-attachments/assets/f4e0997d-c7cf-4b23-8aa7-9af75a63d41f" alt="Distances" width="300">
-![Screenshot from 2025-03-10 14-46-30](https://github.com/user-attachments/assets/6d589e09-09ff-497b-be1c-22769d116a33)
 
 #### His-TEV-hYAP/hTEAD4
 
+
+
+
+<img src="https://github.com/user-attachments/assets/4edcb68c-d6c3-4b5f-a298-6fd6b8005172" alt="Verteporfin" width="500">
+<img src="https://github.com/user-attachments/assets/01cf44b5-4c15-4de4-bc14-1335627e6afe" alt="Verteporfin" width="500">
+
 #### His-YAP/TEAD4
+
+
+<img src="https://github.com/user-attachments/assets/90fc2f70-de31-4bb8-96ad-be705602ae69" alt="Verteporfin" width="500">
+<img src="https://github.com/user-attachments/assets/b150e98b-8735-4c17-b91a-4e08e999148d" alt="Verteporfin" width="500">
 
 ### Di-hidroergotamina
 
 
 #### His-TEV-hYAP/hTEAD4
-<img src="https://github.com/user-attachments/assets/1f062c2d-ab2d-4542-9758-9e6c995abd35" alt="Dihidro_2d_pic" width="300">
+<img src="https://github.com/user-attachments/assets/fef333e4-4e27-4737-ba7d-56bb0e9d9271" alt="Dihidro_2d_pic" width="500">
+<img src="https://github.com/user-attachments/assets/3d03c334-4b97-4204-a33c-03ae5b11123c" alt="Dihidro_2d_pic" width="500">
+
 
 #### His-YAP/TEAD4
+
+<img src="https://github.com/user-attachments/assets/e7a529c7-dfd9-4ecb-bf6e-9d87dbce051b" alt="Dihidro_2d_pic" width="500">
+<img src="https://github.com/user-attachments/assets/a03b210d-5e68-40c1-b79a-83322e274a5e" alt="Dihidro_2d_pic" width="500">
+
+
 
 
 ## TEAD-targeting 1, 2 or 3 binding sites
@@ -172,16 +189,23 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 #### His-TEV-hYAP/hTEAD4
 <img src="https://github.com/user-attachments/assets/27183c7d-42fb-420f-aac9-b5227d12806a" alt="Distances" width="400">
+Doing a 2D docking representation: 
+<img src="https://github.com/user-attachments/assets/42f03f24-dc36-415c-9584-b99c74a38ae7" alt="K975" width="500">
+<img src="https://github.com/user-attachments/assets/c2b06763-057c-4ada-a9a0-26780602408b" alt="K975" width="500">
 
 
 
 #### His-YAP/TEAD4
 <img src="https://github.com/user-attachments/assets/66321e0d-f73c-4792-8373-1d8bbbcee903" alt="Distances" width="400">
-
-
+Doing a 2D docking representation: 
+<img src="https://github.com/user-attachments/assets/84f30fc3-b8cf-4515-9d6a-c0f59ae889bb" alt="K975" width="500">
+<img src="https://github.com/user-attachments/assets/de63e2e3-0575-4cf8-922b-2dc4481ed666" alt="K975" width="500">
 
 ### TED-347
 
+
+
 #### His-TEV-hYAP/hTEAD4
+
 
 #### His-YAP/TEAD4
