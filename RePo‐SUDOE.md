@@ -133,16 +133,16 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 ### Verteporfin:
 
-![image](https://github.com/user-attachments/assets/6330ed45-3332-46c0-9822-8a47744dbeca)
-
-
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/6330ed45-3332-46c0-9822-8a47744dbeca" alt="Distances" width="300">
+    <img src="https://github.com/user-attachments/assets/f4e0997d-c7cf-4b23-8aa7-9af75a63d41f" alt="Distances" width="300">
+</p>
 
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/927cec07-0b6d-4b0d-9cb8-c254d556b648) |
 |:--:|
 | [From: Wei, Changran & Li, Xiangqi. (2020). Determination of the migration effect and molecular docking of verteporfin in different subtypes of breast cancer cells. Molecular Medicine Reports. 22. 10.3892/mmr.2020.11482.](https://www.researchgate.net/publication/344090103_Determination_of_the_migration_effect_and_molecular_docking_of_verteporfin_in_different_subtypes_of_breast_cancer_cells) |
 
 
-<img src="https://github.com/user-attachments/assets/f4e0997d-c7cf-4b23-8aa7-9af75a63d41f" alt="Distances" width="300">
 
 #### His-TEV-hYAP/hTEAD4
 
@@ -151,6 +151,18 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 <img src="https://github.com/user-attachments/assets/4edcb68c-d6c3-4b5f-a298-6fd6b8005172" alt="Verteporfin" width="500">
 <img src="https://github.com/user-attachments/assets/01cf44b5-4c15-4de4-bc14-1335627e6afe" alt="Verteporfin" width="500">
+
+##### Analysis:
+
+| <img src="https://github.com/user-attachments/assets/1f415c0b-f1d4-4178-b8f6-f13dbfa94e17" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/3f81e8c6-6751-4296-b013-38ae7d740af2" alt="Distances" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+###### Matrix Contacts
+
+<img src="https://github.com/user-attachments/assets/861f0b9e-d0ec-4ef4-864b-19bd5ea4487b" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/c86eb10f-352d-4aa6-8b3e-2db065e5e21a" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/11d58be1-6035-44f9-a2f0-2a214c2718de" alt="LIG-YAP" width="1000">
 
 #### His-YAP/TEAD4
 
