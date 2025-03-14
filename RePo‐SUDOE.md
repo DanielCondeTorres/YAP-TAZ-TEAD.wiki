@@ -60,6 +60,11 @@ Here, we present the results of the free Molecular Dynamic simulations starting 
 - **YAP** in **:red_circle: red**
 - **TEAD** in **:large_blue_circle: blue**.
 
+![image](https://github.com/user-attachments/assets/c3019618-de4b-47b8-aa09-8bd557d0ff34)
+
+| <img src="" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/c3019618-de4b-47b8-aa09-8bd557d0ff34" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *RMSF TEAD* | *RMSF YAP* |
 
 
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/bc0d5b15-c6b7-4fe2-9b3b-016b30a31864) |
