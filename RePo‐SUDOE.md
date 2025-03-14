@@ -75,16 +75,19 @@ Here, we present the results of the free Molecular Dynamic simulations starting 
 
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/6f17dbd0-d195-4f13-aceb-3b83097cf9a4) |
 |:--:|
-| *DSSP TEAD* |
+| *% SS per residue: TEAD* |
 
 
 
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/2a6feb06-5b80-4693-a8d6-107a2e1900c5) |
 |:--:|
-| *DSSP YAP* |
+| *% SS  per residue: YAP* |
 
 
 
+| <img src="https://github.com/user-attachments/assets/70a23918-26f9-4d3d-b529-20ac45a9a10a" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/f47c1b51-d682-4a00-b661-8aeb7b1baee2" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
 ## His-YAP/TEAD4
 
 ![no-tev](https://github.com/user-attachments/assets/4e6e4e5d-4f7d-4d15-a6d1-dbe8085f4449)
@@ -260,16 +263,21 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 ### K-975
 
 
+
+
+
+
+
 <table align="center">
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/612dbc46-bea6-4cfd-a4f3-6b01ecc24566" alt="LIGAND" width="300">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/27183c7d-42fb-420f-aac9-b5227d12806a" alt="TEV" width="400">
+      <img src="https://github.com/user-attachments/assets/2a0b6e05-5267-45ce-bf54-68ce3b79e6cc" alt="TEV" width="1000">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/66321e0d-f73c-4792-8373-1d8bbbcee903" alt="NOT-TEV" width="400">
+      <img src="https://github.com/user-attachments/assets/8f8428a5-8d50-4bfa-a980-36ba848eb052" alt="NOT-TEV" width="1000">
     </td>
   </tr>
   <tr>
