@@ -146,12 +146,20 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 #### His-TEV-hYAP/hTEAD4
 
-
-
-<p align="center">
-    <img src="https://github.com/user-attachments/assets/4edcb68c-d6c3-4b5f-a298-6fd6b8005172" alt="Verteporfin" width="500">
-    <img src="https://github.com/user-attachments/assets/01cf44b5-4c15-4de4-bc14-1335627e6afe" alt="Verteporfin" width="400">
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/4edcb68c-d6c3-4b5f-a298-6fd6b8005172" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/01cf44b5-4c15-4de4-bc14-1335627e6afe" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: Verteporfin</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
 
 
 
@@ -169,29 +177,75 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 #### His-YAP/TEAD4
 
-<p align="center">
-     <img src="https://github.com/user-attachments/assets/90fc2f70-de31-4bb8-96ad-be705602ae69" alt="Verteporfin" width="500">
-     <img src="https://github.com/user-attachments/assets/b150e98b-8735-4c17-b91a-4e08e999148d" alt="Verteporfin" width="400">
-</p>
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/90fc2f70-de31-4bb8-96ad-be705602ae69" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/b150e98b-8735-4c17-b91a-4e08e999148d" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: Verteporfin</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
 
-### Di-hidroergotamina
+##### Analysis:
+
+| <img src="https://github.com/user-attachments/assets/8a1a5d79-5acc-408a-8ded-4da52627beab" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/4be9690b-f38f-464f-98ce-5078c2ba2f5b" alt="Distances" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+###### Matrix Contacts
+
+<img src="https://github.com/user-attachments/assets/48d592a6-372c-44e3-a6b1-7db2b8c1f3a2" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/25e1c9f2-e4a8-4154-97b3-82001619eb97" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/bae76c50-2ae2-4f81-afe8-62123fcfa7a2" alt="LIG-YAP" width="1000">
+### Di-hidroergotamin
 
 
 #### His-TEV-hYAP/hTEAD4
 
-<p align="center">
-   <img src="https://github.com/user-attachments/assets/fef333e4-4e27-4737-ba7d-56bb0e9d9271" alt="Dihidro_2d_pic" width="500">
-   <img src="https://github.com/user-attachments/assets/3d03c334-4b97-4204-a33c-03ae5b11123c" alt="Dihidro_2d_pic" width="400">
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/fef333e4-4e27-4737-ba7d-56bb0e9d9271" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/3d03c334-4b97-4204-a33c-03ae5b11123c" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: Di-hidroergotamina</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
+
 
 
 
 #### His-YAP/TEAD4
-<p align="center">
-    <img src="https://github.com/user-attachments/assets/e7a529c7-dfd9-4ecb-bf6e-9d87dbce051b" alt="Dihidro_2d_pic" width="500">
-    <img src="https://github.com/user-attachments/assets/a03b210d-5e68-40c1-b79a-83322e274a5e" alt="Dihidro_2d_pic" width="400">
-</p>
+
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/e7a529c7-dfd9-4ecb-bf6e-9d87dbce051b" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/a03b210d-5e68-40c1-b79a-83322e274a5e" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: Di-hidroergotamina</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
 
 
 
@@ -230,20 +284,43 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 Doing a 2D docking representation: 
 
-<p align="center">
-   <img src="https://github.com/user-attachments/assets/42f03f24-dc36-415c-9584-b99c74a38ae7" alt="K975" width="500">
-   <img src="https://github.com/user-attachments/assets/c2b06763-057c-4ada-a9a0-26780602408b" alt="K975" width="400">
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/42f03f24-dc36-415c-9584-b99c74a38ae7" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/c2b06763-057c-4ada-a9a0-26780602408b" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
 
 
 #### His-YAP/TEAD4
 
 Doing a 2D docking representation: 
 
-<p align="center">
-    <img src="https://github.com/user-attachments/assets/84f30fc3-b8cf-4515-9d6a-c0f59ae889bb" alt="K975" width="500">
-    <img src="https://github.com/user-attachments/assets/de63e2e3-0575-4cf8-922b-2dc4481ed666" alt="K975" width="400">
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/84f30fc3-b8cf-4515-9d6a-c0f59ae889bb" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/de63e2e3-0575-4cf8-922b-2dc4481ed666" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
+
 ### TED-347
 
 
