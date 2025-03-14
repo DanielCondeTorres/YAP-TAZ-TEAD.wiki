@@ -1,4 +1,4 @@
-In this project we are going to use the following sequences: representation from(https://github.com/janash/iqb-2024/tree/main)
+In this project we are going to use the following sequences: 
 
 ## For TEAD:
 
@@ -205,11 +205,29 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 ### K-975
 
-<img src="https://github.com/user-attachments/assets/612dbc46-bea6-4cfd-a4f3-6b01ecc24566" alt="Distances" width="300">
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/612dbc46-bea6-4cfd-a4f3-6b01ecc24566" alt="LIGAND" width="300">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/27183c7d-42fb-420f-aac9-b5227d12806a" alt="TEV" width="400">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/66321e0d-f73c-4792-8373-1d8bbbcee903" alt="NOT-TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND</b></td>
+    <td align="center"><b>His-TEV-hYAP/hTEAD4</b></td>
+    <td align="center"><b>His-YAP/TEAD4</b></td>
+  </tr>
+</table>
 
 
 #### His-TEV-hYAP/hTEAD4
-<img src="https://github.com/user-attachments/assets/27183c7d-42fb-420f-aac9-b5227d12806a" alt="Distances" width="400">
+
 Doing a 2D docking representation: 
 
 <p align="center">
@@ -219,7 +237,7 @@ Doing a 2D docking representation:
 
 
 #### His-YAP/TEAD4
-<img src="https://github.com/user-attachments/assets/66321e0d-f73c-4792-8373-1d8bbbcee903" alt="Distances" width="400">
+
 Doing a 2D docking representation: 
 
 <p align="center">
