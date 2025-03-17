@@ -260,6 +260,10 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 ## TEAD-targeting 1, 2 or 3 binding sites
 
 ### BS 3 :  15-AA peptide
+
+### BS 3 :  Inventiva patent-22
+
+
 ### BS 2: tricyclic compound 42
 
 
@@ -357,9 +361,3 @@ Doing a 2D docking representation:
 
 
 
-### Dihydropyrazolo
-
-#### His-TEV-hYAP/hTEAD4
-
-
-#### His-YAP/TEAD4
