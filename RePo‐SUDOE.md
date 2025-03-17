@@ -342,3 +342,24 @@ Doing a 2D docking representation:
 
 
 #### His-YAP/TEAD4
+
+
+
+### Flufenamic acid
+
+
+
+#### His-TEV-hYAP/hTEAD4
+
+
+#### His-YAP/TEAD4
+
+
+
+
+### Dihydropyrazolo
+
+#### His-TEV-hYAP/hTEAD4
+
+
+#### His-YAP/TEAD4
