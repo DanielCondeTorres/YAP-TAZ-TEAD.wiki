@@ -75,23 +75,24 @@ We have started studying the stability of the complex formed with the typical RM
 | *RMSF TEAD* | *RMSF YAP* |
 
 
-
+After the stability analysis we have calculated the contact matrix between the two subunits (TEAD vs. YAP) in the last two subunits... ns
 
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/bc0d5b15-c6b7-4fe2-9b3b-016b30a31864) |
 |:--:|
 | *Contact Map* | 
 
+Where the highest activity (between alpha carbons of the protein) is found between residues 43-52 of YAP and 317-361 of TEAD.
 
+On the other hand, we have obtained the time evolution between contacts of the two subunits as well as the distance between their centers of masses.
 
 | <img src="https://github.com/user-attachments/assets/58b8006d-bd57-4e51-84cc-472d5ec18194" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/42b65b09-5366-4a36-a47e-ccec0170c0cb" alt="Distances" width="600"> |
 |:--:|:--:|
 | *Distance between com YAP-TEAD vs Time* | *Contacts between com YAP-TEAD* |
 
-
+Finally, we have studied the evolution of the secondary structure of our subunits, by means of the average % along the secondary structure trajectory per residue:
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/6f17dbd0-d195-4f13-aceb-3b83097cf9a4) |
 |:--:|
 | *% SS per residue: TEAD* |
-
 
 
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/2a6feb06-5b80-4693-a8d6-107a2e1900c5) |
@@ -99,10 +100,15 @@ We have started studying the stability of the complex formed with the typical RM
 | *% SS  per residue: YAP* |
 
 
+ As well as the dssp analysis:
+
 
 | <img src="https://github.com/user-attachments/assets/70a23918-26f9-4d3d-b529-20ac45a9a10a" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/f47c1b51-d682-4a00-b661-8aeb7b1baee2" alt="DSSP" width="600"> |
 |:--:|:--:|
 | *DSSP TEAD* | *DSSP YAP* |
+
+
+
 ## His-YAP/TEAD4
 
 ![no-tev](https://github.com/user-attachments/assets/4e6e4e5d-4f7d-4d15-a6d1-dbe8085f4449)
@@ -279,6 +285,21 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 #### His-TEV-hYAP/hTEAD4
 
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/0230659e-5c3d-4015-9b7d-105ed895ad90" alt="LIGAND Inventiva" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/ae3662af-2216-4807-b64f-258466bcf2ae" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: Di-hidroergotamina</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+In this structure, our blin docking seems to place it in the central pocket, but in the next one, it is right with the binding site 3.
 
 
 #### His-YAP/TEAD4
