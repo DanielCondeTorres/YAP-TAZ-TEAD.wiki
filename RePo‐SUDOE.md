@@ -60,11 +60,21 @@ Here, we present the results of the free Molecular Dynamic simulations starting 
 - **YAP** in **:red_circle: red**
 - **TEAD** in **:large_blue_circle: blue**.
 
+We have started studying the stability of the complex formed with the typical RMSD and RMSF analyses. 
 
 
-| <img src="https://github.com/user-attachments/assets/c3019618-de4b-47b8-aa09-8bd557d0ff34" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/c3019618-de4b-47b8-aa09-8bd557d0ff34" alt="DSSP" width="600"> |
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/05161df8-dcdc-4a80-baaa-8f26e6be2fa1" alt="RMSD" width="800">
+
+</p>
+
+
+| <img src="https://github.com/user-attachments/assets/c3019618-de4b-47b8-aa09-8bd557d0ff34" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/c26b3aed-ef21-4ebc-97ab-6cb31694fa41" alt="DSSP" width="600"> |
 |:--:|:--:|
 | *RMSF TEAD* | *RMSF YAP* |
+
+
 
 
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/bc0d5b15-c6b7-4fe2-9b3b-016b30a31864) |
@@ -263,6 +273,29 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 ### BS 3 :  Inventiva patent-22
 
+
+
+
+#### His-TEV-hYAP/hTEAD4
+
+
+
+
+#### His-YAP/TEAD4
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/bd15c95b-3e9e-48d6-9cf0-abc4a051fe75" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/8eb71a52-1b6c-4ec4-899d-aaf006135359" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: Di-hidroergotamina</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
 
 ### BS 2: tricyclic compound 42
 
