@@ -228,6 +228,8 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 <img src="https://github.com/user-attachments/assets/48d592a6-372c-44e3-a6b1-7db2b8c1f3a2" alt="YAP-TEAD" width="1000">
 <img src="https://github.com/user-attachments/assets/25e1c9f2-e4a8-4154-97b3-82001619eb97" alt="LIG-TEAD" width="1000">
 <img src="https://github.com/user-attachments/assets/bae76c50-2ae2-4f81-afe8-62123fcfa7a2" alt="LIG-YAP" width="1000">
+
+
 ### Di-hidroergotamin
 
 
@@ -296,7 +298,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: Di-hidroergotamina</b></td>
+    <td align="center"><b>LIGAND: Inventiva patent-22</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -314,7 +316,7 @@ In this structure, our blin docking seems to place it in the central pocket, but
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: Di-hidroergotamina</b></td>
+    <td align="center"><b>LIGAND: Inventiva patent-22</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
