@@ -285,10 +285,11 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 #### His-TEV-hYAP/hTEAD4
 
 
+
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/0230659e-5c3d-4015-9b7d-105ed895ad90" alt="LIGAND Inventiva" width="500">
+      <img src="https://github.com/user-attachments/assets/aa447234-3bca-4d95-b3b9-7afffcca5aa2" alt="LIGAND Inventiva" width="500">
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/ae3662af-2216-4807-b64f-258466bcf2ae" alt="TEV" width="400">
