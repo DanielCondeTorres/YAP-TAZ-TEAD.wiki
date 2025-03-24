@@ -169,7 +169,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 
 
-#### His-TEV-hYAP/hTEAD4
+#### ⟶  His-TEV-hYAP/hTEAD4
 
 <table align="center">
   <tr>
@@ -200,7 +200,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 <img src="https://github.com/user-attachments/assets/c86eb10f-352d-4aa6-8b3e-2db065e5e21a" alt="LIG-TEAD" width="1000">
 <img src="https://github.com/user-attachments/assets/11d58be1-6035-44f9-a2f0-2a214c2718de" alt="LIG-YAP" width="1000">
 
-#### His-YAP/TEAD4
+#### ⟶  His-YAP/TEAD4
 
 
 <table align="center">
@@ -234,7 +234,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 ### ⭐ <u>Di-hidroergotamin</u>
 
 
-#### His-TEV-hYAP/hTEAD4
+#### ⟶  His-TEV-hYAP/hTEAD4
 
 <table align="center">
   <tr>
@@ -255,7 +255,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 
 
-#### His-YAP/TEAD4
+#### ⟶  His-YAP/TEAD4
 
 
 <table align="center">
@@ -278,7 +278,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 ## TEAD-targeting 1, 2 or 3 binding sites
 
-### BS 3 :  15-AA peptide
+### ⭐ <u> BS 3 :  15-AA peptide</u>
 
 The [peptide](https://www.sciencedirect.com/science/article/pii/S0960894X19304020) selected was: XPWRLRKXPDSFAKEPX from  [6Q36](https://www.rcsb.org/structure/6Q36) 
 ![Screenshot from 2025-03-24 10-31-21](https://github.com/user-attachments/assets/9c1115cd-2919-4ec7-b906-cdafcb706ec0)
@@ -290,7 +290,7 @@ The [peptide](https://www.sciencedirect.com/science/article/pii/S0960894X1930402
 
 
 
-#### His-TEV-hYAP/hTEAD4
+#### ⟶ His-TEV-hYAP/hTEAD4
 
 
 
@@ -327,7 +327,7 @@ In this structure, our blind docking seems to place it in the central pocket, bu
 
 
 
-#### His-YAP/TEAD4
+#### ⟶ His-YAP/TEAD4
 <table align="center">
   <tr>
     <td align="center">
@@ -381,6 +381,11 @@ In this structure, our blind docking seems to place it in the central pocket, bu
 
 ## TEAD-targeting hydrophobic pocket : allosteric PPID
 
+
+
+
+
+
 ###  ⭐ <u>K-975</u>
 
 
@@ -409,7 +414,7 @@ In this structure, our blind docking seems to place it in the central pocket, bu
 </table>
 
 
-#### His-TEV-hYAP/hTEAD4
+#### ⟶ His-TEV-hYAP/hTEAD4
 
 Doing a 2D docking representation: 
 
@@ -430,7 +435,7 @@ Doing a 2D docking representation:
 
 
 
-#### His-YAP/TEAD4
+#### ⟶ His-YAP/TEAD4
 
 Doing a 2D docking representation: 
 
@@ -472,7 +477,7 @@ Doing a 2D docking representation:
   </tr>
 </table>
 
-#### His-TEV-hYAP/hTEAD4
+#### ⟶ His-TEV-hYAP/hTEAD4
 
 <table align="center">
   <tr>
@@ -490,7 +495,7 @@ Doing a 2D docking representation:
 </table>
 
 
-#### His-YAP/TEAD4
+#### ⟶ His-YAP/TEAD4
 
 
 <table align="center">
@@ -536,7 +541,7 @@ Doing a 2D docking representation:
 </table>
 
 
-#### His-TEV-hYAP/hTEAD4
+#### ⟶ His-TEV-hYAP/hTEAD4
 <table align="center">
   <tr>
     <td align="center">
@@ -552,8 +557,9 @@ Doing a 2D docking representation:
   </tr>
 </table>
 
+##### 📊 Analysis:
 
-#### His-YAP/TEAD4
+#### ⟶ His-YAP/TEAD4
 
 
 <table align="center">
