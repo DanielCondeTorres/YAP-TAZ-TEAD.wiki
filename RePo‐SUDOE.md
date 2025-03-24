@@ -155,7 +155,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 ## Yap-targeting molecules
 
-### Verteporfin:
+### ⭐ <u>Verteporfin</u>
 
 <p align="center">
     <img src="https://github.com/user-attachments/assets/6330ed45-3332-46c0-9822-8a47744dbeca" alt="Distances" width="300">
@@ -165,6 +165,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 | ![Descripción de la imagen](https://github.com/user-attachments/assets/927cec07-0b6d-4b0d-9cb8-c254d556b648) |
 |:--:|
 | [From: Wei, Changran & Li, Xiangqi. (2020). Determination of the migration effect and molecular docking of verteporfin in different subtypes of breast cancer cells. Molecular Medicine Reports. 22. 10.3892/mmr.2020.11482.](https://www.researchgate.net/publication/344090103_Determination_of_the_migration_effect_and_molecular_docking_of_verteporfin_in_different_subtypes_of_breast_cancer_cells) |
+
 
 
 
@@ -187,7 +188,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 
 
-##### Analysis:
+##### 📊 Analysis:
 
 | <img src="https://github.com/user-attachments/assets/1f415c0b-f1d4-4178-b8f6-f13dbfa94e17" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/3f81e8c6-6751-4296-b013-38ae7d740af2" alt="Distances" width="600"> |
 |:--:|:--:|
@@ -217,7 +218,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
   </tr>
 </table>
 
-##### Analysis:
+##### 📊 Analysis:
 
 | <img src="https://github.com/user-attachments/assets/8a1a5d79-5acc-408a-8ded-4da52627beab" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/4be9690b-f38f-464f-98ce-5078c2ba2f5b" alt="Distances" width="600"> |
 |:--:|:--:|
@@ -230,7 +231,7 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 <img src="https://github.com/user-attachments/assets/bae76c50-2ae2-4f81-afe8-62123fcfa7a2" alt="LIG-YAP" width="1000">
 
 
-### Di-hidroergotamin
+### ⭐ <u>Di-hidroergotamin</u>
 
 
 #### His-TEV-hYAP/hTEAD4
@@ -284,7 +285,7 @@ The [peptide](https://www.sciencedirect.com/science/article/pii/S0960894X1930402
 
 
 
-### BS 3 :  Inventiva patent-22
+### ⭐ <u>BS 3 :  Inventiva patent-22</u>
 
 
 
@@ -309,7 +310,7 @@ The [peptide](https://www.sciencedirect.com/science/article/pii/S0960894X1930402
 </table>
 In this structure, our blind docking seems to place it in the central pocket, but in the next one, it is right with the binding site 3.
 
-##### Analysis:
+##### 📊 Analysis:
 
 
 | <img src="https://github.com/user-attachments/assets/99830c7b-f0bd-430a-9aae-b949a4d2c1e6" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/e84af05e-7d62-4f63-ab29-1aad5d4cd46b" alt="Distances" width="600"> |
@@ -344,7 +345,7 @@ In this structure, our blind docking seems to place it in the central pocket, bu
 
 
 
-##### Analysis:
+##### 📊 Analysis:
 
 
 
@@ -365,7 +366,7 @@ In this structure, our blind docking seems to place it in the central pocket, bu
 
 ### BS 2: tricyclic compound 42
 
-##### Analysis:
+##### 📊 Analysis:
 
 
 | <img src="" alt="Contacts" width="600"> | <img src="" alt="Distances" width="600"> |
@@ -380,7 +381,7 @@ In this structure, our blind docking seems to place it in the central pocket, bu
 
 ## TEAD-targeting hydrophobic pocket : allosteric PPID
 
-### K-975
+###  ⭐ <u>K-975</u>
 
 
 
@@ -449,9 +450,27 @@ Doing a 2D docking representation:
 </table>
 
 
-### TED-347
+### ⭐ <u>TED-347</u>
 
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/07252227-e93d-437c-841d-fb5a376288b9" alt="LIGAND" width="300">
+    </td>
+    <td align="center">
+      <img src="" alt="TEV" width="1000">
+    </td>
+    <td align="center">
+      <img src="" alt="NOT-TEV" width="1000">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND</b></td>
+    <td align="center"><b>His-TEV-hYAP/hTEAD4</b></td>
+    <td align="center"><b>His-YAP/TEAD4</b></td>
+  </tr>
+</table>
 
 #### His-TEV-hYAP/hTEAD4
 
@@ -490,17 +509,41 @@ Doing a 2D docking representation:
 </table>
 
 
-### Flufenamic acid
+### ⭐ <u>Flufenamic acid</u>
+
+ 
+ 
+
+
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/9f20fea0-69b5-4775-ad9e-da0d2c2494c1" alt="LIGAND" width="300">
+    </td>
+    <td align="center">
+      <img src="" alt="TEV" width="1000">
+    </td>
+    <td align="center">
+      <img src="" alt="NOT-TEV" width="1000">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND</b></td>
+    <td align="center"><b>His-TEV-hYAP/hTEAD4</b></td>
+    <td align="center"><b>His-YAP/TEAD4</b></td>
+  </tr>
+</table>
 
 
 #### His-TEV-hYAP/hTEAD4
 <table align="center">
   <tr>
     <td align="center">
-      <img src="" alt="LIGAND" width="500">
+      <img src="https://github.com/user-attachments/assets/86a59424-c3c9-45f8-9af6-a1c333a58c5b" alt="LIGAND" width="500">
     </td>
     <td align="center">
-      <img src="" alt="TEV" width="400">
+      <img src="https://github.com/user-attachments/assets/239e2b9e-2a11-4424-9a0d-943ed9cc5dde" alt="TEV" width="400">
     </td>
   </tr>
   <tr>
@@ -511,13 +554,15 @@ Doing a 2D docking representation:
 
 
 #### His-YAP/TEAD4
+
+
 <table align="center">
   <tr>
     <td align="center">
-      <img src="" alt="LIGAND" width="500">
+      <img src="https://github.com/user-attachments/assets/34157e28-7acf-4f8e-b233-9ac5daa164c4" alt="LIGAND" width="500">
     </td>
     <td align="center">
-      <img src="" alt="TEV" width="400">
+      <img src="https://github.com/user-attachments/assets/79e0a31b-55ba-427b-a5b2-58172225e7e1" alt="TEV" width="400">
     </td>
   </tr>
   <tr>
@@ -526,7 +571,7 @@ Doing a 2D docking representation:
   </tr>
 </table>
 
-
+##### 📊 Analysis:
 
 
 
