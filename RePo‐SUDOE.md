@@ -514,12 +514,13 @@ Doing a 2D docking representation:
 </table>
 
 
+
+
+
+
+
+
 ### ⭐ <u>Flufenamic acid</u>
-
- 
- 
-
-
 
 <table align="center">
   <tr>
@@ -580,4 +581,12 @@ Doing a 2D docking representation:
 ##### 📊 Analysis:
 
 
+| <img src="" alt="Contacts" width="600"> | <img src="" alt="Distances" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
 
+###### Matrix Contacts
+
+<img src="" alt="YAP-TEAD" width="1000">
+<img src="" alt="LIG-TEAD" width="1000">
+<img src="" alt="LIG-YAP" width="1000">
