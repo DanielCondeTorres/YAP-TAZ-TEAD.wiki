@@ -279,6 +279,11 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
 
 ### BS 3 :  15-AA peptide
 
+The [peptide](https://www.sciencedirect.com/science/article/pii/S0960894X19304020) selected was: XPWRLRKXPDSFAKEPX from  [6Q36](https://www.rcsb.org/structure/6Q36) 
+![Screenshot from 2025-03-24 10-31-21](https://github.com/user-attachments/assets/9c1115cd-2919-4ec7-b906-cdafcb706ec0)
+
+
+
 ### BS 3 :  Inventiva patent-22
 
 
@@ -302,7 +307,23 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
-In this structure, our blin docking seems to place it in the central pocket, but in the next one, it is right with the binding site 3.
+In this structure, our blind docking seems to place it in the central pocket, but in the next one, it is right with the binding site 3.
+
+##### Analysis:
+
+
+| <img src="https://github.com/user-attachments/assets/99830c7b-f0bd-430a-9aae-b949a4d2c1e6" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/e84af05e-7d62-4f63-ab29-1aad5d4cd46b" alt="Distances" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+###### Matrix Contacts
+
+<img src="https://github.com/user-attachments/assets/788d87c8-b03b-4efb-b92e-5d5b84561c4a" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/e420d733-b678-41aa-b632-4cfc24f088b0" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/70009111-42c9-4f35-84c7-3c3107c17400" alt="LIG-YAP" width="1000">
+
+
+
 
 
 #### His-YAP/TEAD4
@@ -321,8 +342,41 @@ In this structure, our blin docking seems to place it in the central pocket, but
   </tr>
 </table>
 
+
+
+##### Analysis:
+
+
+
+| <img src="https://github.com/user-attachments/assets/a71d5e51-cf28-4e50-9dc1-801c71777cb1" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/f938ed3d-ab70-4169-adb2-56b6aa86233a" alt="Distances" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+###### Matrix Contacts
+
+![image]()
+
+
+<img src="https://github.com/user-attachments/assets/3aad35a4-7201-4297-8b76-0aa95095b197" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/3d6ed87a-d888-4684-951c-cd8d5a543735" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/aee3f5c4-5fec-4eb3-a69e-29528fc3682c" alt="LIG-YAP" width="1000">
+
+
+
 ### BS 2: tricyclic compound 42
 
+##### Analysis:
+
+
+| <img src="" alt="Contacts" width="600"> | <img src="" alt="Distances" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+###### Matrix Contacts
+
+<img src="" alt="YAP-TEAD" width="1000">
+<img src="" alt="LIG-TEAD" width="1000">
+<img src="" alt="LIG-YAP" width="1000">
 
 ## TEAD-targeting hydrophobic pocket : allosteric PPID
 
@@ -401,19 +455,77 @@ Doing a 2D docking representation:
 
 #### His-TEV-hYAP/hTEAD4
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/f1f449e4-5594-4915-88a3-ada1e22c7b32" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/1108d45c-1e80-4e6e-9a46-2b8643e3ed48" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: TED</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
 
 #### His-YAP/TEAD4
 
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/fdb98932-b5de-4ebb-b210-103568dfa002" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/5a3f790e-e44a-45f1-a149-1417073664d6" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: TED</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
 
 
 ### Flufenamic acid
 
 
-
 #### His-TEV-hYAP/hTEAD4
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: TED</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
 
 
 #### His-YAP/TEAD4
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: TED</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
 
 
 
