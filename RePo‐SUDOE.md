@@ -581,12 +581,15 @@ Doing a 2D docking representation:
 ##### 📊 Analysis:
 
 
-| <img src="" alt="Contacts" width="600"> | <img src="" alt="Distances" width="600"> |
+
+| <img src="https://github.com/user-attachments/assets/015a387b-719a-4627-a26e-15d2bc6e351e" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/b45e16a3-6062-4b19-b62b-ffc492cbd7c8" alt="Distances" width="600"> |
 |:--:|:--:|
 | *Distance between com subunits vs Time* | *Contacts between subunits* |
 
 ###### Matrix Contacts
 
-<img src="" alt="YAP-TEAD" width="1000">
-<img src="" alt="LIG-TEAD" width="1000">
-<img src="" alt="LIG-YAP" width="1000">
+
+
+<img src="https://github.com/user-attachments/assets/0bc96661-2965-4e79-ad09-fdeb64888f73" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/0bfed7eb-ffc3-475d-8a2f-2ea2af946691" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/27c3ab95-a982-4f49-aebf-33348918e444" alt="LIG-YAP" width="1000">
