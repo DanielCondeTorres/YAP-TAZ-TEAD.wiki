@@ -560,6 +560,21 @@ Doing a 2D docking representation:
 
 ##### 📊 Analysis:
 
+
+| <img src="https://github.com/user-attachments/assets/6fc95793-81e1-483a-8b56-a6a1a0c24d63" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/89278ce0-3490-4fd7-9a49-cdc5f184b2b3" alt="Distances" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+###### Matrix Contacts
+
+
+<img src="https://github.com/user-attachments/assets/32a4656e-45b5-44c2-a26a-e77c6067d340" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/3e50526b-a1ea-42d7-ba2b-4991f0a0f833" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/ef6a30ad-9434-4389-8630-bdc0e0d95062" alt="LIG-YAP" width="1000">
+
+
+
+
 #### ⟶ His-YAP/TEAD4
 
 
@@ -585,6 +600,14 @@ Doing a 2D docking representation:
 | <img src="https://github.com/user-attachments/assets/015a387b-719a-4627-a26e-15d2bc6e351e" alt="Contacts" width="600"> | <img src="https://github.com/user-attachments/assets/b45e16a3-6062-4b19-b62b-ffc492cbd7c8" alt="Distances" width="600"> |
 |:--:|:--:|
 | *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+
+
+| <img src="https://github.com/user-attachments/assets/79ea877d-9997-4c19-b66b-dcf5b21f23d8" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/cdbd46cb-2665-4878-964e-9f11e1d2a4bd" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
 
 ###### Matrix Contacts
 
