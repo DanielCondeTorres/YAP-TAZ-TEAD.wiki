@@ -250,7 +250,25 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
+##### 📊 Analysis:
 
+
+
+| <img src="https://github.com/user-attachments/assets/92e9d147-939f-405c-aa06-e63f9a674aec" alt="Distances" width="600"> | <img src="https://github.com/user-attachments/assets/ac777031-22f6-4618-a053-89cf5e2349d5" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+
+| <img src="https://github.com/user-attachments/assets/33f41fe5-9299-4fa2-b927-03a964d809fc" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/7b9249fb-b43f-4c77-a5cd-bba81db5827a" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix  Contacts
+
+<img src="https://github.com/user-attachments/assets/c762aafc-26b0-4efd-8529-82bcdc6f961c" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/75170006-66a1-4a83-aa6f-231142904830" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/7194b2a7-01d6-4cc2-a34c-94222254128d" alt="LIG-YAP" width="1000">
 
 
 
@@ -272,7 +290,20 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
+##### 📊 Analysis:
+| <img src="" alt="Distances" width="600"> | <img src="" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
 
+
+| <img src="" alt="DSSP" width="600"> | <img src="" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
+<img src="" alt="YAP-TEAD" width="1000">
+<img src="" alt="LIG-TEAD" width="1000">
+<img src="" alt="LIG-YAP" width="1000">
 
 
 
@@ -355,7 +386,7 @@ In this structure, our blind docking seems to place it in the central pocket, bu
 
 ###### Matrix Contacts
 
-![image]()
+
 
 
 <img src="https://github.com/user-attachments/assets/3aad35a4-7201-4297-8b76-0aa95095b197" alt="YAP-TEAD" width="1000">
@@ -364,20 +395,123 @@ In this structure, our blind docking seems to place it in the central pocket, bu
 
 
 
-### BS 2: tricyclic compound 42
+
+### ⭐ <u>BS 2: Conivaptan</u>
+
+#### ⟶ His-TEV-hYAP/hTEAD4
+
+
+Doing a 2D docking representation: 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/c7f75347-8e8e-4cb0-909b-5d7a7e803666" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/09287b1f-f7ac-48a7-a8e2-6ff78aca5943" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
+
+
+#### ⟶ His-YAP/TEAD4
+
+Doing a 2D docking representation: 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/e16a59c8-63a8-4b84-afb7-0c816c8ecfb5" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/0d031218-7763-41b8-ab2b-85d6b6beda00" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
 
 ##### 📊 Analysis:
-
-
-| <img src="" alt="Contacts" width="600"> | <img src="" alt="Distances" width="600"> |
+| <img src="" alt="Distances" width="600"> | <img src="" alt="Contacts" width="600"> |
 |:--:|:--:|
 | *Distance between com subunits vs Time* | *Contacts between subunits* |
 
-###### Matrix Contacts
 
+| <img src="" alt="DSSP" width="600"> | <img src="" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
 <img src="" alt="YAP-TEAD" width="1000">
 <img src="" alt="LIG-TEAD" width="1000">
 <img src="" alt="LIG-YAP" width="1000">
+
+
+
+### ⭐ <u>BS 2: tricyclic compound 42</u>
+
+#### ⟶ His-TEV-hYAP/hTEAD4
+
+Doing a 2D docking representation: 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
+
+
+#### ⟶ His-YAP/TEAD4
+
+Doing a 2D docking representation: 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
+##### 📊 Analysis:
+| <img src="" alt="Distances" width="600"> | <img src="" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+| <img src="" alt="DSSP" width="600"> | <img src="" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
+<img src="" alt="YAP-TEAD" width="1000">
+<img src="" alt="LIG-TEAD" width="1000">
+<img src="" alt="LIG-YAP" width="1000">
+
+
+
+
 
 ## TEAD-targeting hydrophobic pocket : allosteric PPID
 
