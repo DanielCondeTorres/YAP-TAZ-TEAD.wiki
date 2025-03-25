@@ -288,6 +288,8 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
   </tr>
 </table>
 
+
+
 ##### 📊 Analysis:
 
 | <img src="" alt="Distances" width="600"> | <img src="" alt="Contacts" width="600"> |
