@@ -250,15 +250,12 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
+
 ##### 📊 Analysis:
-
-
 
 | <img src="https://github.com/user-attachments/assets/92e9d147-939f-405c-aa06-e63f9a674aec" alt="Distances" width="600"> | <img src="https://github.com/user-attachments/assets/ac777031-22f6-4618-a053-89cf5e2349d5" alt="Contacts" width="600"> |
 |:--:|:--:|
 | *Distance between com subunits vs Time* | *Contacts between subunits* |
-
-
 
 | <img src="https://github.com/user-attachments/assets/33f41fe5-9299-4fa2-b927-03a964d809fc" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/7b9249fb-b43f-4c77-a5cd-bba81db5827a" alt="DSSP" width="600"> |
 |:--:|:--:|
@@ -290,7 +287,9 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
+
 ##### 📊 Analysis:
+
 | <img src="" alt="Distances" width="600"> | <img src="" alt="Contacts" width="600"> |
 |:--:|:--:|
 | *Distance between com subunits vs Time* | *Contacts between subunits* |
