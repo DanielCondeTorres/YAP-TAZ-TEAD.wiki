@@ -317,6 +317,45 @@ The [peptide](https://www.sciencedirect.com/science/article/pii/S0960894X1930402
 
 
 
+
+##### 📊 Analysis His-TEV-hYAP/hTEAD4:
+
+| <img src="https://github.com/user-attachments/assets/df37715f-a326-4539-af6a-0ea6bcee3a28" alt="Distances" width="600"> | <img src="https://github.com/user-attachments/assets/fe6d2fca-4301-4fcd-87bd-badf9db0414b" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+| <img src="https://github.com/user-attachments/assets/72c6db50-3c88-42d5-a916-66d1213c8aa2" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/c28573f2-d541-4710-942c-3c1a2a0e92a9" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
+<img src="https://github.com/user-attachments/assets/f1c335fa-1522-4734-a75f-4c371d7714af" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/835c42e5-dc5d-414c-ac7b-4e6c4978d52d" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/8dafbd3b-07c2-4d1a-ab23-42395f0301ee" alt="LIG-YAP" width="1000">
+
+
+##### 📊 Analysis His-hYAP/TEAD4:
+
+
+| <img src="https://github.com/user-attachments/assets/87e6f1ec-43f5-4797-9662-d4cb26ef73df" alt="Distances" width="600"> | <img src="https://github.com/user-attachments/assets/b00c04f1-845b-4e37-b89c-e402f54d4a7c" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+| <img src="https://github.com/user-attachments/assets/7d756ba8-c04b-4d66-8eb5-e5ea24c9c07c" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/449c4187-10c4-4bf4-9406-4dd31e8fa20f" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
+<img src="https://github.com/user-attachments/assets/1d99bb6e-1c34-4356-9869-9f2a9726355c" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/0ea7920f-5d34-4578-af19-9df443fb0e7e" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/0ce33e25-3236-4565-9b52-f399021d0a47" alt="LIG-YAP" width="1000">
+
+
+
+
+
 ### ⭐ <u>BS 3 :  Inventiva patent-22</u>
 
 
@@ -418,6 +457,25 @@ Doing a 2D docking representation:
   </tr>
 </table>
 
+##### 📊 Analysis:
+
+
+| <img src="https://github.com/user-attachments/assets/47c295b0-891b-4f1a-9670-6d1f2f6ee908" alt="Distances" width="600"> | <img src="https://github.com/user-attachments/assets/6bc43dae-77b2-4c31-9c76-1f72bdcc1274" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+
+
+| <img src="https://github.com/user-attachments/assets/b0b81378-863e-4bfb-a46e-bb2fc56928be" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/6554037c-7fa2-43c8-b17a-155388e67301" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
+
+<img src="https://github.com/user-attachments/assets/ffeb8a3f-d0f3-4be7-b33e-514759b406c9" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/3184815f-13e2-45a6-9dc2-f5c8a2d17839" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/65cdab0d-c381-48ff-aa5e-4dc6ee1ced41" alt="LIG-YAP" width="1000">
 
 
 #### ⟶ His-YAP/TEAD4
@@ -439,19 +497,22 @@ Doing a 2D docking representation:
 </table>
 
 ##### 📊 Analysis:
-| <img src="" alt="Distances" width="600"> | <img src="" alt="Contacts" width="600"> |
+
+
+
+| <img src="https://github.com/user-attachments/assets/0bbd6e07-2deb-4425-b877-7f5ee328c5c3" alt="Distances" width="600"> | <img src="https://github.com/user-attachments/assets/6fc19c22-e349-48dd-8a0b-753d6705c02e" alt="Contacts" width="600"> |
 |:--:|:--:|
 | *Distance between com subunits vs Time* | *Contacts between subunits* |
 
 
-| <img src="" alt="DSSP" width="600"> | <img src="" alt="DSSP" width="600"> |
+| <img src="https://github.com/user-attachments/assets/97a301c2-4b83-444f-a84d-05ec04ef3a8a" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/d896521f-fe65-4dbd-ba6b-95e1dde44fba" alt="DSSP" width="600"> |
 |:--:|:--:|
 | *DSSP TEAD* | *DSSP YAP* |
 
 ###### Matrix Contacts
-<img src="" alt="YAP-TEAD" width="1000">
-<img src="" alt="LIG-TEAD" width="1000">
-<img src="" alt="LIG-YAP" width="1000">
+<img src="https://github.com/user-attachments/assets/0f2e4b4f-ef16-4d98-87c6-8a933e2139b7" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/0b17a1d2-ff26-43c2-a110-53bdf150fade" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/bff9ffc8-f91e-4c38-ae31-eae3e1a1bf09" alt="LIG-YAP" width="1000">
 
 
 
@@ -577,8 +638,6 @@ Doing a 2D docking representation:
 | *Distance between com subunits vs Time* | *Contacts between subunits* |
 
 
-
-
 | <img src="https://github.com/user-attachments/assets/ff847795-4033-4521-b89c-ccc6e04a94df" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/ff33a737-5439-4a8a-bf51-37d0cf9bc43a" alt="DSSP" width="600"> |
 |:--:|:--:|
 | *DSSP TEAD* | *DSSP YAP* |
@@ -612,21 +671,24 @@ Doing a 2D docking representation:
 ##### 📊 Analysis:
 
 
-| <img src="" alt="Distances" width="600"> | <img src="" alt="Contacts" width="600"> |
+
+| <img src="https://github.com/user-attachments/assets/27cfdb56-36f4-495d-a2ea-24c9a6bd26cf" alt="Distances" width="600"> | <img src="https://github.com/user-attachments/assets/34b02407-21af-4a46-a9fa-462cc61cc70e" alt="Contacts" width="600"> |
 |:--:|:--:|
 | *Distance between com subunits vs Time* | *Contacts between subunits* |
 
 
-| <img src="" alt="DSSP" width="600"> | <img src="" alt="DSSP" width="600"> |
+| <img src="https://github.com/user-attachments/assets/8a55b64f-9f30-427b-b03d-47a53768a816" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/9e472c22-66a4-474d-bbbd-e60498afdcb5" alt="DSSP" width="600"> |
 |:--:|:--:|
 | *DSSP TEAD* | *DSSP YAP* |
 
 ###### Matrix Contacts
-<img src="" alt="YAP-TEAD" width="1000">
-<img src="" alt="LIG-TEAD" width="1000">
-<img src="" alt="LIG-YAP" width="1000">
+<img src="https://github.com/user-attachments/assets/e6ec69bf-b1ab-4748-bc60-12944e1d01c9" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/2242a636-96a6-4a58-bcee-1a4221db167c" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/56232455-0d00-4aab-89cd-70a5b278c05d" alt="LIG-YAP" width="1000">
 
 ### ⭐ <u>TED-347</u>
+
+
 
 
 <table align="center">
@@ -666,6 +728,28 @@ Doing a 2D docking representation:
 </table>
 
 
+
+
+
+
+
+
+
+##### 📊 Analysis:
+| <img src="https://github.com/user-attachments/assets/afb062e9-2bbf-4059-8277-85bb72bd2edc" alt="Distances" width="600"> | <img src="https://github.com/user-attachments/assets/ab2aca81-074c-44d6-bba2-90b9402b4061" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+| <img src="https://github.com/user-attachments/assets/e5634493-217f-4490-90ba-461c30cbfaf3" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/9bea7f58-39a6-485a-a150-8026e86a454f" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
+<img src="https://github.com/user-attachments/assets/5b878121-af04-4f6a-b37d-4bbc460c3a06" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/ae4e2e8d-2052-4247-bdd3-1c722ddde64c" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/24a01b97-6658-45b6-b82c-ffcc938ad67d" alt="LIG-YAP" width="1000">
+
 #### ⟶ His-YAP/TEAD4
 
 
@@ -685,6 +769,21 @@ Doing a 2D docking representation:
 </table>
 
 
+
+##### 📊 Analysis:
+| <img src="https://github.com/user-attachments/assets/e69b23d6-eb31-4f16-af07-3dd80dd6337c" alt="Distances" width="600"> | <img src="https://github.com/user-attachments/assets/4a503504-d527-4cca-bc96-2687d6cd3def" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+| <img src="https://github.com/user-attachments/assets/4c95149f-956e-46ec-a892-2ea027be86ea" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/bf691228-8277-481d-a80c-8b46b952f20c" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
+<img src="https://github.com/user-attachments/assets/e22fa3d4-f42b-4359-b1c7-b5712c994a37" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/df58845c-b2f0-4ae4-82df-59ba92a8857e" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/c71c0d53-6033-4c08-9776-d47210da1801" alt="LIG-YAP" width="1000">
 
 
 
