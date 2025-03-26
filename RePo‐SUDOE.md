@@ -568,6 +568,26 @@ Doing a 2D docking representation:
   </tr>
 </table>
 
+##### 📊 Analysis:
+
+
+
+| <img src="https://github.com/user-attachments/assets/78b4f1ea-8c23-4754-a47a-b48298d6f351" alt="Distances" width="600"> | <img src="https://github.com/user-attachments/assets/4c494f63-3d64-48c3-a339-2481786835af" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+
+
+| <img src="https://github.com/user-attachments/assets/ff847795-4033-4521-b89c-ccc6e04a94df" alt="DSSP" width="600"> | <img src="https://github.com/user-attachments/assets/ff33a737-5439-4a8a-bf51-37d0cf9bc43a" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
+
+<img src="https://github.com/user-attachments/assets/5aad4e78-6d29-4bc3-b9a8-d00e25b568c5" alt="YAP-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/bcd0de93-aa9e-45fa-819a-d62c303da769" alt="LIG-TEAD" width="1000">
+<img src="https://github.com/user-attachments/assets/ba91f154-9bbc-457e-b391-5f8a31c86674" alt="LIG-YAP" width="1000">
 
 
 #### ⟶ His-YAP/TEAD4
@@ -589,6 +609,22 @@ Doing a 2D docking representation:
   </tr>
 </table>
 
+##### 📊 Analysis:
+
+
+| <img src="" alt="Distances" width="600"> | <img src="" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+| <img src="" alt="DSSP" width="600"> | <img src="" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
+<img src="" alt="YAP-TEAD" width="1000">
+<img src="" alt="LIG-TEAD" width="1000">
+<img src="" alt="LIG-YAP" width="1000">
 
 ### ⭐ <u>TED-347</u>
 
