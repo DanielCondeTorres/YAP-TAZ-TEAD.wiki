@@ -436,6 +436,12 @@ In this structure, our blind docking seems to place it in the central pocket, bu
 
 
 
+
+
+
+
+
+
 ### ⭐ <u>BS 2: Conivaptan</u>
 
 #### ⟶ His-TEV-hYAP/hTEAD4
@@ -548,6 +554,65 @@ Doing a 2D docking representation:
     </td>
     <td align="center">
       <img src="" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
+##### 📊 Analysis:
+| <img src="" alt="Distances" width="600"> | <img src="" alt="Contacts" width="600"> |
+|:--:|:--:|
+| *Distance between com subunits vs Time* | *Contacts between subunits* |
+
+
+| <img src="" alt="DSSP" width="600"> | <img src="" alt="DSSP" width="600"> |
+|:--:|:--:|
+| *DSSP TEAD* | *DSSP YAP* |
+
+###### Matrix Contacts
+<img src="" alt="YAP-TEAD" width="1000">
+<img src="" alt="LIG-TEAD" width="1000">
+<img src="" alt="LIG-YAP" width="1000">
+
+
+
+### ⭐ <u>BS 3: IAG933</u>
+#### ⟶ His-TEV-hYAP/hTEAD4
+
+
+Doing a 2D docking representation: 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/b51d54f3-7bd1-43ce-9ae3-321818a9264b" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/20a22a78-bfbc-43a6-a913-be5c8f6d603d" alt="TEV" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>Ligand binding to TEAD</b></td>
+  </tr>
+</table>
+
+
+
+#### ⟶ His-YAP/TEAD4
+
+
+
+Doing a 2D docking representation: 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/79857c17-79f0-4f08-b674-0f2e1391b3ce" alt="LIGAND" width="500">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/e125da32-43f2-481f-aa7a-57e8b9d4a4a9" alt="TEV" width="400">
     </td>
   </tr>
   <tr>
