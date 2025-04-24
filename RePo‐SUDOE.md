@@ -458,7 +458,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>LIGAND: Conivaptan</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -497,7 +497,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>LIGAND: Conivaptan</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -537,7 +537,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>LIGAND: tricyclic compound 42</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -557,7 +557,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>LIGAND: tricyclic compound 42</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -594,7 +594,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>LIGAND: IAG933</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -616,7 +616,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>LIGAND: IAG933</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -689,7 +689,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>LIGAND: K-975</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -728,7 +728,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: K975</b></td>
+    <td align="center"><b>LIGAND: K-975</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -787,7 +787,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: TED</b></td>
+    <td align="center"><b>LIGAND: TED-347</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -828,7 +828,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: TED</b></td>
+    <td align="center"><b>LIGAND: TED-347</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -884,11 +884,11 @@ Doing a 2D docking representation:
       <img src="https://github.com/user-attachments/assets/86a59424-c3c9-45f8-9af6-a1c333a58c5b" alt="LIGAND" width="500">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/239e2b9e-2a11-4424-9a0d-943ed9cc5dde" alt="TEV" width="400">
+      <img src="https://github.com/user-attachments/assets/239e2b9e-2a11-4424-9a0d-943ed9cc5dde" alt="TEAD" width="400">
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: TED</b></td>
+    <td align="center"><b>LIGAND: Flufenamic acid</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
@@ -923,7 +923,7 @@ Doing a 2D docking representation:
     </td>
   </tr>
   <tr>
-    <td align="center"><b>LIGAND: TED</b></td>
+    <td align="center"><b>LIGAND: Flufenamic acid</b></td>
     <td align="center"><b>Ligand binding to TEAD</b></td>
   </tr>
 </table>
