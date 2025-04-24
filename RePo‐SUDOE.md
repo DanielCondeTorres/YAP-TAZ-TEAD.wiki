@@ -177,12 +177,12 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
       <img src="https://github.com/user-attachments/assets/4edcb68c-d6c3-4b5f-a298-6fd6b8005172" alt="LIGAND" width="500">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/01cf44b5-4c15-4de4-bc14-1335627e6afe" alt="TEV" width="400">
+      <img src="https://github.com/user-attachments/assets/01cf44b5-4c15-4de4-bc14-1335627e6afe" alt="YAP" width="400">
     </td>
   </tr>
   <tr>
     <td align="center"><b>LIGAND: Verteporfin</b></td>
-    <td align="center"><b>Ligand binding to TEAD</b></td>
+    <td align="center"><b>Ligand binding to YAP</b></td>
   </tr>
 </table>
 
@@ -209,12 +209,12 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
       <img src="https://github.com/user-attachments/assets/90fc2f70-de31-4bb8-96ad-be705602ae69" alt="LIGAND" width="500">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/b150e98b-8735-4c17-b91a-4e08e999148d" alt="TEV" width="400">
+      <img src="https://github.com/user-attachments/assets/b150e98b-8735-4c17-b91a-4e08e999148d" alt="YAP" width="400">
     </td>
   </tr>
   <tr>
     <td align="center"><b>LIGAND: Verteporfin</b></td>
-    <td align="center"><b>Ligand binding to TEAD</b></td>
+    <td align="center"><b>Ligand binding to YAP</b></td>
   </tr>
 </table>
 
@@ -242,12 +242,12 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
       <img src="https://github.com/user-attachments/assets/fef333e4-4e27-4737-ba7d-56bb0e9d9271" alt="LIGAND" width="500">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/3d03c334-4b97-4204-a33c-03ae5b11123c" alt="TEV" width="400">
+      <img src="https://github.com/user-attachments/assets/3d03c334-4b97-4204-a33c-03ae5b11123c" alt="YAP" width="400">
     </td>
   </tr>
   <tr>
     <td align="center"><b>LIGAND: Di-hidroergotamina</b></td>
-    <td align="center"><b>Ligand binding to TEAD</b></td>
+    <td align="center"><b>Ligand binding to YAP</b></td>
   </tr>
 </table>
 
@@ -279,12 +279,12 @@ Leveraging the advanced capabilities of VINA software, we conducted comprehensiv
       <img src="https://github.com/user-attachments/assets/e7a529c7-dfd9-4ecb-bf6e-9d87dbce051b" alt="LIGAND" width="500">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/a03b210d-5e68-40c1-b79a-83322e274a5e" alt="TEV" width="400">
+      <img src="https://github.com/user-attachments/assets/a03b210d-5e68-40c1-b79a-83322e274a5e" alt="YAP" width="400">
     </td>
   </tr>
   <tr>
     <td align="center"><b>LIGAND: Di-hidroergotamina</b></td>
-    <td align="center"><b>Ligand binding to TEAD</b></td>
+    <td align="center"><b>Ligand binding to YAP</b></td>
   </tr>
 </table>
 
